@@ -1,5 +1,5 @@
 # WAI-ARIA Graphics Module
-[W3C Candidate Recommendation 29 March 2018](https://www.w3.org/TR/graphics-aria-1.0/)
+W3C 표준 입후보안 - 2018.03.29
 
 보조 기술(Assistive Technologies)은 장애인에게 적절한 정보를 전달하기 위해 문서 구조와 예상되는 동작에 대한 의미있는 정보가 필요합니다. 이 기술 규격은 웹 그래픽과 관련된 핵심 역할을 하는 [WAI-ARIA 1.1](https://www.w3.org/TR/wai-aria-1.1/) [[WAI-ARIA-1.1](https://www.w3.org/TR/graphics-aria-1.0/#bib-WAI-ARIA-1.1)] 모듈을 정의 합니다. 이를 통해 그래픽의 논리적인 구조를 기술할 수 있고, 보조 기술 사용자가 그래픽에 대한 정보를 얻을 수 있도록 도와줍니다. 
 
