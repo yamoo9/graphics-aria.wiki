@@ -1,4 +1,6 @@
-### graphics-document (role)
+### graphics-object (role)
+
+[graphics-document](../그래픽-문서-(graphics-document)-역할) 섹션의 개별 객체 또는 하위 컴포넌트(구성요소)에 의미를 부여합니다. 그래픽 객체는 중첩된 하위 컴포넌트를 가질 수 있습니다.
 
 [document](https://www.w3.org/TR/wai-aria-1.1/#document) 유형은 콘텐츠의 비주얼 또는 레이아웃에 의미를 부여합니다.
 
