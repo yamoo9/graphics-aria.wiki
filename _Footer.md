@@ -1,1 +1,1 @@
-WAI-ARIA Graphics Module
+[WAI-ARIA Graphics Module](https://www.w3.org/TR/graphics-aria-1.0/)
