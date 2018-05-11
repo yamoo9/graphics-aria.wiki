@@ -4,9 +4,9 @@ ARIA 1.1 [[WAI-ARIA-1.1](https://www.w3.org/TR/graphics-aria-1.0/#bib-WAI-ARIA-1
 
 - [`figure`](https://www.w3.org/TR/wai-aria-1.1/#figure)는 콘텐츠(그래픽 포함)를 포함하는 컨테이너 요소를 정의할 때 사용합니다. `figure`는 종종 `img` 또는 `graphics-document` 역할을 가진 하나 이상의 요소를 포함하지만 텍스트 캡션, 크레딧(credits) 또는 기타 관련 내용을 포함 할 수도 있습니다.
 
-다음 예제는 `img`, `figure`, `graphics-document`의 적절한 사용 방법을 보여줍니다.
-
 <br>
+
+다음 예제는 `img`, `figure`, `graphics-document`의 적절한 사용 방법을 보여줍니다.
 
 ### 예제 6
 
@@ -28,6 +28,5 @@ HTML5 문서에서 인라인 SVG는 때때로 매우 작은(atomic) 이미지를
     <rect width="100%" height="100%" fill="url(#repeat)" />
 </svg>
 ```
-
 
 <br>
