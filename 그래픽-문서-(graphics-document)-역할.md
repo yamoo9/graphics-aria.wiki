@@ -19,7 +19,7 @@
 <br>
 
 > **NOTE**<br><br>
-> ARIA 1.0 사양을 기반으로 유저 에이전트(UA)와 보조 기술(AT)을 지원하기 위해 제작자는 `document` 역할을 대체(fallback) 값으로 `role="graphics-document document"`과 같이 속성 값을 적용할 수 있습니다. 다음 버전의 사양에서는 특수한 의미 구조를 가지는 특정 형태의 그래픽 문서에 대해 보다 구체적인 역할을 정의 할 수 있습니다. 더 구체적인 역할은 `graphics-document`의 하위 클래스가 될 것입니다.
+> ARIA 1.0 사양을 기반으로 유저 에이전트(UA)와 보조 기술(AT)을 지원하기 위해 제작자는 `document` 역할을 대체하는(fallback) 값으로 `role="graphics-document document"`과 같이 속성 값을 적용할 수 있습니다. 다음 버전의 사양에서는 특수한 의미 구조를 가지는 특정 형태의 그래픽 문서에 대해 보다 구체적인 역할을 정의 할 수 있습니다. 더 구체적인 역할은 `graphics-document`의 하위 클래스가 될 것입니다.
 
 <br>
 
