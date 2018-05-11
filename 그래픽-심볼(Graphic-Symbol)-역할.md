@@ -48,4 +48,48 @@
 </g>
 ```
 
-이 예제에서 표시되는 텍스트가 상위 심볼의 레이블에 포함되어야 합니다. **그래픽 심볼의 하위 요소 인 경우 프리젠테이션 콘텐츠로 취급** 되므로 그래픽의 개별 요소로 접근 할 수 없습니다.
+이 예제에서 표시되는 텍스트가 상위 심볼의 레이블에 포함되어야 합니다. **그래픽 심볼([graphics-symbol](https://www.w3.org/TR/graphics-aria-1.0/#graphics-symbol))의 하위 요소 인 경우 프리젠테이션 콘텐츠로 취급** 되므로 그래픽의 개별 요소로 접근 할 수 없습니다.
+
+#### 예제 5
+
+건축 도면 스타일의 SVG 다이어그램은 SVG `symbol` 요소를 재사용 하기 위해 SVG `use` 요소를 사용한 그래픽 심볼(graphics-symbol)로 구성됩니다.
+
+<img src="https://www.w3.org/TR/graphics-aria-1.0/img/blueprint.svg" alt width="540">
+
+```svg
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="400" height="300" viewBox="0 0 400 300"
+     role="graphics-document document">
+
+    <title>5개의 콘센트가 있는 방</title>
+    <desc>문이 1개인 중간 크기 방의 전기 콘센트 위치와 개수를 보여주는 회로도 입니다.</desc>
+
+    <defs> 
+        <symbol id="outlet" viewBox="0 0 30 20"
+                stroke="#000" stroke-width="1.5" pointer-events="all">
+          <desc>전기 콘센트 심볼(기호)는 플러그 모양이 위에 겹쳐있는 원입니다. 플러그는 수직선에서 뻗어 나온 두 개의 수평선으로 구성됩니다.</desc>
+          <circle cx="15" cy="10" r="9" fill="none"/>
+          <line x1="1" y1="7" x2="29" y2="7"/>
+          <line x1="1" y1="13" x2="29" y2="13"/>
+          <line x1="1" y1="1" x2="1" y2="19"/>
+        </symbol>
+    </defs>
+
+    ...
+
+    <g role="group">
+        <use xlink:href="#outlet" role="graphics-symbol img"
+             x="100" y="15" width="45" height="30">
+            <title>전기 콘센트</title>
+            <desc>북서쪽 벽에 위치</desc>
+        </use>
+        <use xlink:href="#outlet" role="graphics-symbol img"
+             x="250" y="15" width="45" height="30">
+            <title>전기 콘센트</title>
+            <desc>북동쪽 벽에 위치</desc>
+        </use>
+        ...
+    </g>
+</svg>
+```
