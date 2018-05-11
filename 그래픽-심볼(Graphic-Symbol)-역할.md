@@ -93,3 +93,16 @@
     </g>
 </svg>
 ```
+
+<br>
+
+##### 특징(Characteristics)
+
+특성 | 값
+--- | ---
+상위 클래스 역할 | [`img`](https://www.w3.org/TR/wai-aria-1.1/#img)
+관련 개념 | [`symbol`](https://en.wikipedia.org/wiki/Symbol)
+상속된 상태, 속성 | [`aria-atomic`](https://www.w3.org/TR/wai-aria-1.1/#aria-atomic)<br> [`aria-busy (state)`](https://www.w3.org/TR/wai-aria-1.1/#aria-busy)<br> [`aria-controls`](https://www.w3.org/TR/wai-aria-1.1/#aria-controls)<br> [`aria-current (state)`](https://www.w3.org/TR/wai-aria-1.1/#aria-current)<br> [`aria-describedby`](https://www.w3.org/TR/wai-aria-1.1/#aria-describedby)<br> [`aria-details`](https://www.w3.org/TR/wai-aria-1.1/#aria-details)<br> [`aria-disabled (state)`](https://www.w3.org/TR/wai-aria-1.1/#aria-disabled)<br> [`aria-dropeffect`](https://www.w3.org/TR/wai-aria-1.1/#aria-dropeffect)<br> [`aria-errormessage`](https://www.w3.org/TR/wai-aria-1.1/#aria-errormessage)<br> [`aria-expanded (state)`](https://www.w3.org/TR/wai-aria-1.1/#aria-expanded)<br> [`aria-flowto`](https://www.w3.org/TR/wai-aria-1.1/#aria-flowto)<br> [`aria-grabbed (state)`](https://www.w3.org/TR/wai-aria-1.1/#aria-grabbed)<br> [`aria-haspopup`](https://www.w3.org/TR/wai-aria-1.1/#aria-haspopup)<br> [`aria-hidden (state)`](https://www.w3.org/TR/wai-aria-1.1/#aria-hidden)<br> [`aria-invalid (state)`](https://www.w3.org/TR/wai-aria-1.1/#aria-invalid)<br> [`aria-keyshortcuts`](https://www.w3.org/TR/wai-aria-1.1/#aria-keyshortcuts)<br> [`aria-label`](https://www.w3.org/TR/wai-aria-1.1/#aria-label)<br> [`aria-labelledby`](https://www.w3.org/TR/wai-aria-1.1/#aria-labelledby)<br> [`aria-live`](https://www.w3.org/TR/wai-aria-1.1/#aria-live)<br> [`aria-owns`](https://www.w3.org/TR/wai-aria-1.1/#aria-owns)<br> [`aria-relevant`](https://www.w3.org/TR/wai-aria-1.1/#aria-relevant)<br> [`aria-roledescription`](https://www.w3.org/TR/wai-aria-1.1/#aria-roledescription)
+이름 | author
+접근 가능한 이름 필요 | true
+자식 요소 표현화(Children Presentational) | true
