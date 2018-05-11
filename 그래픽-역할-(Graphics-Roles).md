@@ -32,3 +32,55 @@
 
 - **그래픽 심볼**([graphics-symbol](https://www.w3.org/TR/graphics-aria-1.0/#graphics-symbol))<br>
 중요한 의미가 부여된 그래픽보다 단순한 의미 또는 범주(카테고리)를 전달하는데 사용 되는 그래픽 객체입니다. 차트나 지도와 같이 더 큰 구조의 그래픽 컴포넌트일 수 있습니다. 심볼 자체는 매우 작은(atomic) 객체입니다. 자식 요소는 프레젠테이션으로 처리되어 접근성 트리에서 무시됩니다.
+
+#### graphics-document (role)
+
+[document](https://www.w3.org/TR/wai-aria-1.1/#document)와 같은 유형의 비주얼 또는 레이아웃 콘텐츠에 의미를 부여합니다.
+
+다른 document 유형과 마찬가지로 graphics-document 역할은 사용자의 기본 상호 작용 모드가 애플리케이션을 컨트롤하기 보다는 문서를 탐색 할 것으로 예상되는 관련 정보가 포함 된 페이지 영역의 루트 요소에 적용됩니다. 
+
+이 역할을 가진 요소는 문서 파일의 루트 요소이거나 그 안에 중첩 된 구조 일 수 있습니다.
+
+은 graphics-document다음과 유사한 역할을 구별 할 수있다 :
+
+다른 문서와 비교하여, a graphics-document 는 시각적 (보통 2 차원 적) 표현의 의미 적 중요성에 의해 구별된다. 사용자 에이전트와 보조 기술은 해야한다 그래픽의 탐색을 지원할 때이 점을 고려. 문서의 서식을 다시 지정하거나 스타일을 변경하는 접근성 기술 graphics-document 은 내용의 의미 론적 역할 및 관계와 일치하는 방식을 제외하고 a의 레이아웃을 변경 해서는 안됩니다 .
+
+an img과 관련하여 , a graphics-document 는 내용의 구조화 된 특성으로 구별됩니다. 그 자식 요소는 의미 적 의미를 가질 수 있으며 링크 또는 기타 대화 형 위젯을 포함 할 수 있습니다.
+
+a graphics-object와 관련하여 a graphics-document는 자체 포함되어 있습니다. 주변 콘텐츠와 분리되면 그 의미가 지속됩니다. graphics-document역할 이있는 요소 는 하위 내용의 해석을위한 범위와 컨텍스트를 정의합니다.
+
+일반적으로 저자 는graphics-document 차트,지도, 다이어그램, 기술 도면, 청사진 및 교육용 그래픽과 같은 구조화 된 그래픽에 대한 역할을 사용해야합니다 ( SHOULD) . 그러나 단일 대형 그래픽에 의미를 희생시키지 않고 안전하게 재 배열 할 수있는 개별 영역이있는 경우 해당 영역 각각은 구별 되어야 합니다 graphics-document. 다른 역할 (예 figure:)을 함께 그룹화하는 데 사용할 수 있습니다. 하나 graphics-document는 다른 차트 안에 중첩 될 수 있습니다. 예를 들어지도에 포함 된 막 대형 차트 또는 차트 패널 매트릭스에 역할이 있어야합니다.graphics-document. 중첩 된 문서는 캡슐화를 제공합니다. 내부 그래픽과 외부 그래픽의 구성 요소 간 탐색은 명시 적이어야합니다.
+
+##### 예제 1
+
+전기 회로를 그린 SVG 다이어그램은 간단한 그래픽 문서입니다.
+
+<img src="https://www.w3.org/TR/graphics-aria-1.0/img/circuit-diagram.svg" alt width="740">
+
+```svg
+<svg xmlns="https://www.w3.org/2000/svg" 
+     width="400" height="200" viewBox="0 0 200 100"
+     role="graphics-document document">
+
+     <title>간단한 회로(simple circuit)</title>
+     <desc>1개 소스, 1개 스위치 및 1개 부하를 갖는 회로</desc>
+
+     <style type="text/css">
+        /* 생략 */
+     </style>
+
+     <g id="battery-1" role="graphics-symbol img"
+        aria-roledescription="source" aria-label="배터리(battery)"
+        transform="translate(20,50)">
+        <path d="M-15,-5 h30 M-5,5 h10"/>
+     </g>
+
+     <path id="wire-1" role="graphics-symbol img"
+          aria-label="와이어 연결(wire connecting)"
+          aria-labelledby="wire-1 battery-1 switch-1"
+          class="wire" d="M20,45 V20 H90"/>
+
+     <!-- 스위치, 더 많은 전선 및 전구를 나타내는 그래픽 코드 -->
+
+</svg>
+```
