@@ -2,26 +2,14 @@
 
 [graphics-document](https://github.com/yamoo9/graphics-aria/wiki/%EA%B7%B8%EB%9E%98%ED%94%BD-%EB%AC%B8%EC%84%9C-(graphics-document)-%EC%97%AD%ED%95%A0) 섹션의 개별 객체 또는 하위 컴포넌트(구성요소)에 의미를 부여합니다. 그래픽 객체는 중첩된 하위 컴포넌트를 가질 수 있습니다.
 
-[document](https://www.w3.org/TR/wai-aria-1.1/#document) 유형은 콘텐츠의 비주얼 또는 레이아웃에 의미를 부여합니다.
+연결되지 않은 객체의 집합(collection)을 나타내는 컨테이너 요소에는 그룹([`group`](https://www.w3.org/TR/wai-aria-1.1/#group)) 또는 목록([`list`](https://www.w3.org/TR/wai-aria-1.1/#list)) 역할을 제공해야 합니다. 의미를 갖지 않고, 부모 요소에 의해 제공된 의미 컨텍스트를 변경하지 않는 그룹화 요소들에 [`none`](https://www.w3.org/TR/wai-aria-1.1/#none) 또는 [`presentation`](https://www.w3.org/TR/wai-aria-1.1/#presentation) 역할을 설정하면 안됩니다.
 
-다른 문서 유형과 유사하게 그래픽 문서 역할은 사용자의 기본 상호 작용 모드가 문서를 검색하는 것이 아니라 애플리케이션을 제어 할 것으로 예상 되며, 관련 정보를 포함하는 페이지 영역의 루트 요소에 적용됩니다. 이 역할 요소는 문서 파일의 루트 요소, 또는 그 안에 중첩 된 구조일 수 있습니다.
-
-`graphics-document`는 다음과 같은 유사한 역할과 구별될 수 있습니다.
-
-- 다른 문서와 달리, `graphics-document`는 시각적 (보통 2차원) 표현의 의미적 중요성으로 구별됩니다. 사용자 에이전트와 보조 기술은 그래픽 탐색을 지원할 때 이 점을 고려해야 합니다. 문서의 서식을 다시 지정하거나 스타일을 변경하는 접근성 기술은 콘텐츠의 의미적인 역할, 관계와 일치하는 방식을 제외하고 `graphics-document`의 레이아웃을 변경 해서는 안됩니다.
-
-- [`img`](https://www.w3.org/TR/wai-aria-1.1/#img)와 관련하여 `graphics-document`는 콘텐츠의 구조화 된 특성으로 구별됩니다. 자식 요소는 의미를 가질 수 있으며 링크 또는 기타 인터랙티브 위젯을 포함 할 수 있습니다.
-
-- [`graphics-object`](https://www.w3.org/TR/graphics-aria-1.0/#graphics-object)와 관련하여 `graphics-document`는 자체 포함되어 있습니다. 주변 콘텐츠와 분리되면 그 의미가 지속됩니다. `graphics-document` 역할이 설정된 요소는 하위 내용의 해석을 위한 범위(scope)와 컨텍스트를 정의합니다.
-
-일반적으로 제작자는 차트, 지도, 다이어그램, 기술 도면, 청사진 및 교육용 그래픽과 같은 구조화 된 그래픽에 `graphics-document` 역할을 사용해야 합니다. 단, 의미를 변질시키지 않고 재배열 할 수 있는 개별 영역이 있는 1개의 큰 그래픽일 경우 각 영역은 고유한 `graphic-document`로 구성되어야 합니다. 
-
-그리고 다른 역할(예: `figure` 등)과 함께 그룹화하는데 사용할 수 있습니다. `graphics-document`는 다른 차트 안에 중첩될 수 있습니다. 예를 들면 지도에 포함된 막대형 차트 또는 차트 패널 행렬(matrix)은 `graphics-document`의 역할을 가져야 합니다. 중첩된 문서는 캡슐화(encapsulation)를 제공합니다. 내부 그래픽과 외부 그래픽 컴포넌트 간 탐색은 명시적 이어야 합니다.
+`graphics-document`와 달리 `graphics-object`는 자체 포함할 필요가 없으며 탐색을 위한 새로운 컨텍스트를 설정하지 않습니다. 그러나 유저 에이전트(UA)와 보조 기술(AT)은 사용자(특히 보는데 장애가 있는 사용자)가 중첩된 구조((계층 구조)를 탐색하는 방법을 제공해야 합니다.
 
 <br>
 
 > **NOTE**<br><br>
-> ARIA 1.0 사양을 기반으로 유저 에이전트(UA)와 보조 기술(AT)을 지원하기 위해 제작자는 `document` 역할을 대체(fallback) 값으로 `role="graphics-document document"`과 같이 속성 값을 적용할 수 있습니다. 다음 버전의 사양에서는 특수한 의미 구조를 가지는 특정 형태의 그래픽 문서에 대해 보다 구체적인 역할을 정의 할 수 있습니다. 더 구체적인 역할은 `graphics-document`의 하위 클래스가 될 것입니다.
+> ARIA 1.0 사양을 기반으로 유저 에이전트(UA)와 보조 기술(AT)을 지원하기 위해 제작자는 `group` 역할을 대체하는(fallback) 값으로 `role = "graphics-object group"`과 같이 속성 값을 적용할 수 있습니다. 
 
 <br>
 
