@@ -24,7 +24,7 @@
 
 그래픽 객체에 여러 하위 컴포넌트가 있는 경우 그룹 역할을 명시적으로 설정하여 대체합니다.
 
-<img src="https://www.w3.org/TR/graphics-aria-1.0/img/house-graphicsroles.svg" alt width="540">
+<img src="https://rawgit.com/yamoo9/graphics-aria/master/assets/house-graphicsroles.svg" alt width="740">
 
 ```svg
 <svg xmlns="https://www.w3.org/2000/svg"
