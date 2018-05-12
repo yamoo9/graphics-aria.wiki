@@ -128,3 +128,24 @@ HTML5 문서에서 인라인 SVG는 때때로 매우 작은(atomic) 이미지를
 </figure>
 ```
 
+<br>
+
+### 예제 7
+
+HTML5 게임을 만들기 위해 캔버스(Canvas)를 사용할 경우, 동적으로 생성된 대체(fallback) DOM 안의 각 요소들은 혼합(합성)된 그래픽을 만드는 여러 이미지를 나타낼 수 있습니다.
+
+```html
+<canvas role="graphics-document">
+    <p id="scene-desc" role="img" 
+       aria-label="던전(Dungeon)"
+       aria-describedby="scene-desc">
+       문이 긴 복도를 향해 열립니다. 어느 쪽이든 걸음마다 철창 문이 있습니다. 그리고 돌 벽에는 젖은 물방울이 떨어집니다.
+    </p>
+    <p id="grue-1" role="img"
+       aria-label="전율(Grue)"
+       aria-describedby="grue-1">
+       불규칙한 모양으로 형태를 알기 어려운 뭔가 불길한 생물이 통로를 막고 있습니다.
+   </p>
+   <!-- 게임 컨트롤을 나타내는 보다 많은 DOM 요소 -->
+</canvas>
+```
