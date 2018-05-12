@@ -33,7 +33,7 @@
 
 전기 회로 SVG 다이어그램 내에 그려진 전구, 배터리, 스위치, 로드를 나타내는 그래픽은 각각 개별적인 심볼(기호)입니다.
 
-<img src="https://www.w3.org/TR/graphics-aria-1.0/img/circuit-diagram.svg" alt width="540">
+<img src="https://rawgit.com/yamoo9/graphics-aria/master/assets/circuit-diagram.svg" alt width="740">
 
 ```svg
 <g id="lightbulb-1" role="graphics-symbol img"
@@ -54,7 +54,7 @@
 
 건축 도면 스타일의 SVG 다이어그램은 SVG `symbol` 요소를 재사용 하기 위해 SVG `use` 요소를 사용한 그래픽 심볼(graphics-symbol)로 구성됩니다.
 
-<img src="https://www.w3.org/TR/graphics-aria-1.0/img/blueprint.svg" alt width="540">
+<img src="https://rawgit.com/yamoo9/graphics-aria/master/assets/blueprint.svg" alt width="740">
 
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg"
