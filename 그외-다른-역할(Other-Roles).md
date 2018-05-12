@@ -14,7 +14,7 @@ ARIA 1.1 [[WAI-ARIA-1.1](https://www.w3.org/TR/graphics-aria-1.0/#bib-WAI-ARIA-1
 
 HTML5 문서에서 인라인 SVG는 때때로 매우 작은(atomic) 이미지를 나타낼 수 있습니다. 그래픽이 텍스트 흐름의 일부인 경우 첫 번째 예와 같이 이 역할로 충분합니다.
 
-[<img width="450" src="https://preview.ibb.co/nnb5RJ/2018_05_11_4_40_16.png" alt>](https://www.w3.org/TR/graphics-aria-1.0/img/img-role-for-svg.html)
+[<img width="740" src="https://raw.githubusercontent.com/yamoo9/graphics-aria/master/assets/figure-01.png" alt>](https://www.w3.org/TR/graphics-aria-1.0/img/img-role-for-svg.html)
 
 ```html
 <p>
@@ -42,7 +42,7 @@ HTML5 문서에서 인라인 SVG는 때때로 매우 작은(atomic) 이미지를
 
 다음 예제는 동일한 내용을 제공하지만 단락 텍스트의 흐름과 별도로 위치를 다시 잡을 수 있는 `figure`로 구성됩니다.
 
-[<img width="450" src="https://preview.ibb.co/nfng1J/2018_05_12_9_14_27.png" alt>](https://www.w3.org/TR/graphics-aria-1.0/img/nested-figures.html)
+[<img width="740" src="https://raw.githubusercontent.com/yamoo9/graphics-aria/master/assets/figure-02.png" alt>](https://www.w3.org/TR/graphics-aria-1.0/img/nested-figures.html)
 
 ```html
 <figure id="fig1" role="figure region">
@@ -73,7 +73,7 @@ HTML5 문서에서 인라인 SVG는 때때로 매우 작은(atomic) 이미지를
 
 마지막으로 다음 예시는 `graphics-document`를 사용하여 `figure` 요소에 복잡한 주석(annotations)을 그래픽에 포함 시킵니다. 그래픽의 2개 섹션은 [`graphics-object`](https://www.w3.org/TR/graphics-aria-1.0/#graphics-object)이며 주석은 개별 레이블과 설명을 가지고 있습니다.
 
-[<img width="450" src="https://preview.ibb.co/hQdPoy/2018_05_12_9_31_15.png" alt>](https://www.w3.org/TR/graphics-aria-1.0/img/figure-graphics-doc.html)
+[<img width="740" src="https://raw.githubusercontent.com/yamoo9/graphics-aria/master/assets/figure-03.png" alt>](https://www.w3.org/TR/graphics-aria-1.0/img/figure-graphics-doc.html)
 
 ```html
 <figure id="fig1" role="figure region">
