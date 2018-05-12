@@ -27,7 +27,7 @@
 
 전기 회로를 그린 SVG 다이어그램은 간단한 그래픽 문서입니다.
 
-<img src="https://rawgit.com/yamoo9/graphics-aria/master/assets/circuit-diagram.svg" alt width="540">
+<img src="https://rawgit.com/yamoo9/graphics-aria/master/assets/circuit-diagram.svg" alt width="740">
 
 ```svg
 <svg xmlns="https://www.w3.org/2000/svg" 
